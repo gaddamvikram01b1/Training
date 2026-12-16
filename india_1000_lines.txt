@@ -1,0 +1,1000 @@
+Line 1: India is the seventh-largest country by geographical area in the world.
+Line 2: The official name of the country is the Republic of India.
+Line 3: New Delhi serves as the capital city of India.
+Line 4: India shares its land borders with Pakistan, China, Nepal, Bhutan, Bangladesh, and Myanmar.
+Line 5: The Indian Ocean, Arabian Sea, and the Bay of Bengal surround the Indian peninsula.
+Line 6: The national emblem of India is adapted from the Lion Capital of Ashoka at Sarnath.
+Line 7: The national flag of India is a horizontal tricolor of saffron, white, and green with the Ashoka Chakra.
+Line 8: The national anthem of India, 'Jana Gana Mana', was composed by Rabindranath Tagore.
+Line 9: The national song of India is 'Vande Mataram', composed by Bankim Chandra Chatterjee.
+Line 10: India achieved independence from British rule on August 15, 1947.
+Line 11: The Constitution of India came into effect on January 26, 1950, making it a republic.
+Line 12: India is known as the world's largest democracy.
+Line 13: The standard currency of the nation is the Indian Rupee (INR).
+Line 14: The Ganges is considered the most sacred river in India.
+Line 15: The majestic Himalayan mountain range forms the northern boundary of India.
+Line 16: The Taj Mahal, one of the Seven Wonders of the World, is located in Agra, Uttar Pradesh.
+Line 17: India is divided into 28 states and 8 union territories.
+Line 18: Hindi and English are the official languages used by the central government.
+Line 19: The Eighth Schedule of the Indian Constitution recognizes 22 official languages.
+Line 20: Yoga and Ayurveda originated in ancient India thousands of years ago.
+Line 21: India is the birthplace of major world religions including Hinduism, Buddhism, Jainism, and Sikhism.
+Line 22: The national animal of India is the Royal Bengal Tiger.
+Line 23: The national bird of India is the Indian Peacock.
+Line 24: The national flower of India is the Lotus.
+Line 25: The national fruit of India is the Mango.
+Line 26: The national tree of India is the Banyan Tree.
+Line 27: The national river of India is the Ganga.
+Line 28: The Indian economy is one of the fastest-growing major economies in the world.
+Line 29: ISRO (Indian Space Research Organisation) is India's premier national space agency.
+Line 30: India successfully launched its lunar mission, Chandrayaan-3, landing near the Moon's south pole.
+Line 31: Andhra Pradesh is an integral state contributing to the rich diversity of India.
+Line 32: Culture and traditions thrive beautifully across all regions of Andhra Pradesh.
+Line 33: Arunachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 34: Culture and traditions thrive beautifully across all regions of Arunachal Pradesh.
+Line 35: Assam is an integral state contributing to the rich diversity of India.
+Line 36: Culture and traditions thrive beautifully across all regions of Assam.
+Line 37: Bihar is an integral state contributing to the rich diversity of India.
+Line 38: Culture and traditions thrive beautifully across all regions of Bihar.
+Line 39: Chhattisgarh is an integral state contributing to the rich diversity of India.
+Line 40: Culture and traditions thrive beautifully across all regions of Chhattisgarh.
+Line 41: Goa is an integral state contributing to the rich diversity of India.
+Line 42: Culture and traditions thrive beautifully across all regions of Goa.
+Line 43: Gujarat is an integral state contributing to the rich diversity of India.
+Line 44: Culture and traditions thrive beautifully across all regions of Gujarat.
+Line 45: Haryana is an integral state contributing to the rich diversity of India.
+Line 46: Culture and traditions thrive beautifully across all regions of Haryana.
+Line 47: Himachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 48: Culture and traditions thrive beautifully across all regions of Himachal Pradesh.
+Line 49: Jharkhand is an integral state contributing to the rich diversity of India.
+Line 50: Culture and traditions thrive beautifully across all regions of Jharkhand.
+Line 51: Karnataka is an integral state contributing to the rich diversity of India.
+Line 52: Culture and traditions thrive beautifully across all regions of Karnataka.
+Line 53: Kerala is an integral state contributing to the rich diversity of India.
+Line 54: Culture and traditions thrive beautifully across all regions of Kerala.
+Line 55: Madhya Pradesh is an integral state contributing to the rich diversity of India.
+Line 56: Culture and traditions thrive beautifully across all regions of Madhya Pradesh.
+Line 57: Maharashtra is an integral state contributing to the rich diversity of India.
+Line 58: Culture and traditions thrive beautifully across all regions of Maharashtra.
+Line 59: Manipur is an integral state contributing to the rich diversity of India.
+Line 60: Culture and traditions thrive beautifully across all regions of Manipur.
+Line 61: Meghalaya is an integral state contributing to the rich diversity of India.
+Line 62: Culture and traditions thrive beautifully across all regions of Meghalaya.
+Line 63: Mizoram is an integral state contributing to the rich diversity of India.
+Line 64: Culture and traditions thrive beautifully across all regions of Mizoram.
+Line 65: Nagaland is an integral state contributing to the rich diversity of India.
+Line 66: Culture and traditions thrive beautifully across all regions of Nagaland.
+Line 67: Odisha is an integral state contributing to the rich diversity of India.
+Line 68: Culture and traditions thrive beautifully across all regions of Odisha.
+Line 69: Punjab is an integral state contributing to the rich diversity of India.
+Line 70: Culture and traditions thrive beautifully across all regions of Punjab.
+Line 71: Rajasthan is an integral state contributing to the rich diversity of India.
+Line 72: Culture and traditions thrive beautifully across all regions of Rajasthan.
+Line 73: Sikkim is an integral state contributing to the rich diversity of India.
+Line 74: Culture and traditions thrive beautifully across all regions of Sikkim.
+Line 75: Tamil Nadu is an integral state contributing to the rich diversity of India.
+Line 76: Culture and traditions thrive beautifully across all regions of Tamil Nadu.
+Line 77: Telangana is an integral state contributing to the rich diversity of India.
+Line 78: Culture and traditions thrive beautifully across all regions of Telangana.
+Line 79: Tripura is an integral state contributing to the rich diversity of India.
+Line 80: Culture and traditions thrive beautifully across all regions of Tripura.
+Line 81: Uttar Pradesh is an integral state contributing to the rich diversity of India.
+Line 82: Culture and traditions thrive beautifully across all regions of Uttar Pradesh.
+Line 83: Uttarakhand is an integral state contributing to the rich diversity of India.
+Line 84: Culture and traditions thrive beautifully across all regions of Uttarakhand.
+Line 85: West Bengal is an integral state contributing to the rich diversity of India.
+Line 86: Culture and traditions thrive beautifully across all regions of West Bengal.
+Line 87: Andaman and Nicobar Islands is a unique union territory managed under the central administration of India.
+Line 88: Chandigarh is a unique union territory managed under the central administration of India.
+Line 89: Dadra and Nagar Haveli and Daman and Diu is a unique union territory managed under the central administration of India.
+Line 90: Delhi is a unique union territory managed under the central administration of India.
+Line 91: Jammu and Kashmir is a unique union territory managed under the central administration of India.
+Line 92: Ladakh is a unique union territory managed under the central administration of India.
+Line 93: Lakshadweep is a unique union territory managed under the central administration of India.
+Line 94: Puducherry is a unique union territory managed under the central administration of India.
+Line 95: India's developmental milestone number 1 highlights progress in science, infrastructure, and technology.
+Line 96: India's developmental milestone number 2 highlights progress in science, infrastructure, and technology.
+Line 97: India's developmental milestone number 3 highlights progress in science, infrastructure, and technology.
+Line 98: India's developmental milestone number 4 highlights progress in science, infrastructure, and technology.
+Line 99: India's developmental milestone number 5 highlights progress in science, infrastructure, and technology.
+Line 100: India's developmental milestone number 6 highlights progress in science, infrastructure, and technology.
+Line 101: India's developmental milestone number 7 highlights progress in science, infrastructure, and technology.
+Line 102: India's developmental milestone number 8 highlights progress in science, infrastructure, and technology.
+Line 103: India's developmental milestone number 9 highlights progress in science, infrastructure, and technology.
+Line 104: India's developmental milestone number 10 highlights progress in science, infrastructure, and technology.
+Line 105: India's developmental milestone number 11 highlights progress in science, infrastructure, and technology.
+Line 106: India's developmental milestone number 12 highlights progress in science, infrastructure, and technology.
+Line 107: India's developmental milestone number 13 highlights progress in science, infrastructure, and technology.
+Line 108: India's developmental milestone number 14 highlights progress in science, infrastructure, and technology.
+Line 109: India's developmental milestone number 15 highlights progress in science, infrastructure, and technology.
+Line 110: India's developmental milestone number 16 highlights progress in science, infrastructure, and technology.
+Line 111: India's developmental milestone number 17 highlights progress in science, infrastructure, and technology.
+Line 112: India's developmental milestone number 18 highlights progress in science, infrastructure, and technology.
+Line 113: India's developmental milestone number 19 highlights progress in science, infrastructure, and technology.
+Line 114: India's developmental milestone number 20 highlights progress in science, infrastructure, and technology.
+Line 115: India's developmental milestone number 21 highlights progress in science, infrastructure, and technology.
+Line 116: India's developmental milestone number 22 highlights progress in science, infrastructure, and technology.
+Line 117: India's developmental milestone number 23 highlights progress in science, infrastructure, and technology.
+Line 118: India's developmental milestone number 24 highlights progress in science, infrastructure, and technology.
+Line 119: India's developmental milestone number 25 highlights progress in science, infrastructure, and technology.
+Line 120: India's developmental milestone number 26 highlights progress in science, infrastructure, and technology.
+Line 121: India's developmental milestone number 27 highlights progress in science, infrastructure, and technology.
+Line 122: India's developmental milestone number 28 highlights progress in science, infrastructure, and technology.
+Line 123: India's developmental milestone number 29 highlights progress in science, infrastructure, and technology.
+Line 124: India's developmental milestone number 30 highlights progress in science, infrastructure, and technology.
+Line 125: India's developmental milestone number 31 highlights progress in science, infrastructure, and technology.
+Line 126: India's developmental milestone number 32 highlights progress in science, infrastructure, and technology.
+Line 127: India's developmental milestone number 33 highlights progress in science, infrastructure, and technology.
+Line 128: India's developmental milestone number 34 highlights progress in science, infrastructure, and technology.
+Line 129: India's developmental milestone number 35 highlights progress in science, infrastructure, and technology.
+Line 130: India's developmental milestone number 36 highlights progress in science, infrastructure, and technology.
+Line 131: India's developmental milestone number 37 highlights progress in science, infrastructure, and technology.
+Line 132: India's developmental milestone number 38 highlights progress in science, infrastructure, and technology.
+Line 133: India's developmental milestone number 39 highlights progress in science, infrastructure, and technology.
+Line 134: India's developmental milestone number 40 highlights progress in science, infrastructure, and technology.
+Line 135: India's developmental milestone number 41 highlights progress in science, infrastructure, and technology.
+Line 136: India's developmental milestone number 42 highlights progress in science, infrastructure, and technology.
+Line 137: India's developmental milestone number 43 highlights progress in science, infrastructure, and technology.
+Line 138: India's developmental milestone number 44 highlights progress in science, infrastructure, and technology.
+Line 139: India's developmental milestone number 45 highlights progress in science, infrastructure, and technology.
+Line 140: India's developmental milestone number 46 highlights progress in science, infrastructure, and technology.
+Line 141: India's developmental milestone number 47 highlights progress in science, infrastructure, and technology.
+Line 142: India's developmental milestone number 48 highlights progress in science, infrastructure, and technology.
+Line 143: India's developmental milestone number 49 highlights progress in science, infrastructure, and technology.
+Line 144: India's developmental milestone number 50 highlights progress in science, infrastructure, and technology.
+Line 145: India's developmental milestone number 51 highlights progress in science, infrastructure, and technology.
+Line 146: India's developmental milestone number 52 highlights progress in science, infrastructure, and technology.
+Line 147: India's developmental milestone number 53 highlights progress in science, infrastructure, and technology.
+Line 148: India's developmental milestone number 54 highlights progress in science, infrastructure, and technology.
+Line 149: India's developmental milestone number 55 highlights progress in science, infrastructure, and technology.
+Line 150: India's developmental milestone number 56 highlights progress in science, infrastructure, and technology.
+Line 151: India's developmental milestone number 57 highlights progress in science, infrastructure, and technology.
+Line 152: India's developmental milestone number 58 highlights progress in science, infrastructure, and technology.
+Line 153: India's developmental milestone number 59 highlights progress in science, infrastructure, and technology.
+Line 154: India's developmental milestone number 60 highlights progress in science, infrastructure, and technology.
+Line 155: India's developmental milestone number 61 highlights progress in science, infrastructure, and technology.
+Line 156: India's developmental milestone number 62 highlights progress in science, infrastructure, and technology.
+Line 157: India's developmental milestone number 63 highlights progress in science, infrastructure, and technology.
+Line 158: India's developmental milestone number 64 highlights progress in science, infrastructure, and technology.
+Line 159: India's developmental milestone number 65 highlights progress in science, infrastructure, and technology.
+Line 160: India's developmental milestone number 66 highlights progress in science, infrastructure, and technology.
+Line 161: India's developmental milestone number 67 highlights progress in science, infrastructure, and technology.
+Line 162: India's developmental milestone number 68 highlights progress in science, infrastructure, and technology.
+Line 163: India's developmental milestone number 69 highlights progress in science, infrastructure, and technology.
+Line 164: India's developmental milestone number 70 highlights progress in science, infrastructure, and technology.
+Line 165: India's developmental milestone number 71 highlights progress in science, infrastructure, and technology.
+Line 166: India's developmental milestone number 72 highlights progress in science, infrastructure, and technology.
+Line 167: India's developmental milestone number 73 highlights progress in science, infrastructure, and technology.
+Line 168: India's developmental milestone number 74 highlights progress in science, infrastructure, and technology.
+Line 169: India's developmental milestone number 75 highlights progress in science, infrastructure, and technology.
+Line 170: India's developmental milestone number 76 highlights progress in science, infrastructure, and technology.
+Line 171: India's developmental milestone number 77 highlights progress in science, infrastructure, and technology.
+Line 172: India's developmental milestone number 78 highlights progress in science, infrastructure, and technology.
+Line 173: India's developmental milestone number 79 highlights progress in science, infrastructure, and technology.
+Line 174: India's developmental milestone number 80 highlights progress in science, infrastructure, and technology.
+Line 175: India's developmental milestone number 81 highlights progress in science, infrastructure, and technology.
+Line 176: India's developmental milestone number 82 highlights progress in science, infrastructure, and technology.
+Line 177: India's developmental milestone number 83 highlights progress in science, infrastructure, and technology.
+Line 178: India's developmental milestone number 84 highlights progress in science, infrastructure, and technology.
+Line 179: India's developmental milestone number 85 highlights progress in science, infrastructure, and technology.
+Line 180: India's developmental milestone number 86 highlights progress in science, infrastructure, and technology.
+Line 181: India's developmental milestone number 87 highlights progress in science, infrastructure, and technology.
+Line 182: India's developmental milestone number 88 highlights progress in science, infrastructure, and technology.
+Line 183: India's developmental milestone number 89 highlights progress in science, infrastructure, and technology.
+Line 184: India's developmental milestone number 90 highlights progress in science, infrastructure, and technology.
+Line 185: India's developmental milestone number 91 highlights progress in science, infrastructure, and technology.
+Line 186: India's developmental milestone number 92 highlights progress in science, infrastructure, and technology.
+Line 187: India's developmental milestone number 93 highlights progress in science, infrastructure, and technology.
+Line 188: India's developmental milestone number 94 highlights progress in science, infrastructure, and technology.
+Line 189: India's developmental milestone number 95 highlights progress in science, infrastructure, and technology.
+Line 190: India's developmental milestone number 96 highlights progress in science, infrastructure, and technology.
+Line 191: India's developmental milestone number 97 highlights progress in science, infrastructure, and technology.
+Line 192: India's developmental milestone number 98 highlights progress in science, infrastructure, and technology.
+Line 193: India's developmental milestone number 99 highlights progress in science, infrastructure, and technology.
+Line 194: India's developmental milestone number 100 highlights progress in science, infrastructure, and technology.
+Line 195: India is the seventh-largest country by geographical area in the world.
+Line 196: The official name of the country is the Republic of India.
+Line 197: New Delhi serves as the capital city of India.
+Line 198: India shares its land borders with Pakistan, China, Nepal, Bhutan, Bangladesh, and Myanmar.
+Line 199: The Indian Ocean, Arabian Sea, and the Bay of Bengal surround the Indian peninsula.
+Line 200: The national emblem of India is adapted from the Lion Capital of Ashoka at Sarnath.
+Line 201: The national flag of India is a horizontal tricolor of saffron, white, and green with the Ashoka Chakra.
+Line 202: The national anthem of India, 'Jana Gana Mana', was composed by Rabindranath Tagore.
+Line 203: The national song of India is 'Vande Mataram', composed by Bankim Chandra Chatterjee.
+Line 204: India achieved independence from British rule on August 15, 1947.
+Line 205: The Constitution of India came into effect on January 26, 1950, making it a republic.
+Line 206: India is known as the world's largest democracy.
+Line 207: The standard currency of the nation is the Indian Rupee (INR).
+Line 208: The Ganges is considered the most sacred river in India.
+Line 209: The majestic Himalayan mountain range forms the northern boundary of India.
+Line 210: The Taj Mahal, one of the Seven Wonders of the World, is located in Agra, Uttar Pradesh.
+Line 211: India is divided into 28 states and 8 union territories.
+Line 212: Hindi and English are the official languages used by the central government.
+Line 213: The Eighth Schedule of the Indian Constitution recognizes 22 official languages.
+Line 214: Yoga and Ayurveda originated in ancient India thousands of years ago.
+Line 215: India is the birthplace of major world religions including Hinduism, Buddhism, Jainism, and Sikhism.
+Line 216: The national animal of India is the Royal Bengal Tiger.
+Line 217: The national bird of India is the Indian Peacock.
+Line 218: The national flower of India is the Lotus.
+Line 219: The national fruit of India is the Mango.
+Line 220: The national tree of India is the Banyan Tree.
+Line 221: The national river of India is the Ganga.
+Line 222: The Indian economy is one of the fastest-growing major economies in the world.
+Line 223: ISRO (Indian Space Research Organisation) is India's premier national space agency.
+Line 224: India successfully launched its lunar mission, Chandrayaan-3, landing near the Moon's south pole.
+Line 225: Andhra Pradesh is an integral state contributing to the rich diversity of India.
+Line 226: Culture and traditions thrive beautifully across all regions of Andhra Pradesh.
+Line 227: Arunachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 228: Culture and traditions thrive beautifully across all regions of Arunachal Pradesh.
+Line 229: Assam is an integral state contributing to the rich diversity of India.
+Line 230: Culture and traditions thrive beautifully across all regions of Assam.
+Line 231: Bihar is an integral state contributing to the rich diversity of India.
+Line 232: Culture and traditions thrive beautifully across all regions of Bihar.
+Line 233: Chhattisgarh is an integral state contributing to the rich diversity of India.
+Line 234: Culture and traditions thrive beautifully across all regions of Chhattisgarh.
+Line 235: Goa is an integral state contributing to the rich diversity of India.
+Line 236: Culture and traditions thrive beautifully across all regions of Goa.
+Line 237: Gujarat is an integral state contributing to the rich diversity of India.
+Line 238: Culture and traditions thrive beautifully across all regions of Gujarat.
+Line 239: Haryana is an integral state contributing to the rich diversity of India.
+Line 240: Culture and traditions thrive beautifully across all regions of Haryana.
+Line 241: Himachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 242: Culture and traditions thrive beautifully across all regions of Himachal Pradesh.
+Line 243: Jharkhand is an integral state contributing to the rich diversity of India.
+Line 244: Culture and traditions thrive beautifully across all regions of Jharkhand.
+Line 245: Karnataka is an integral state contributing to the rich diversity of India.
+Line 246: Culture and traditions thrive beautifully across all regions of Karnataka.
+Line 247: Kerala is an integral state contributing to the rich diversity of India.
+Line 248: Culture and traditions thrive beautifully across all regions of Kerala.
+Line 249: Madhya Pradesh is an integral state contributing to the rich diversity of India.
+Line 250: Culture and traditions thrive beautifully across all regions of Madhya Pradesh.
+Line 251: Maharashtra is an integral state contributing to the rich diversity of India.
+Line 252: Culture and traditions thrive beautifully across all regions of Maharashtra.
+Line 253: Manipur is an integral state contributing to the rich diversity of India.
+Line 254: Culture and traditions thrive beautifully across all regions of Manipur.
+Line 255: Meghalaya is an integral state contributing to the rich diversity of India.
+Line 256: Culture and traditions thrive beautifully across all regions of Meghalaya.
+Line 257: Mizoram is an integral state contributing to the rich diversity of India.
+Line 258: Culture and traditions thrive beautifully across all regions of Mizoram.
+Line 259: Nagaland is an integral state contributing to the rich diversity of India.
+Line 260: Culture and traditions thrive beautifully across all regions of Nagaland.
+Line 261: Odisha is an integral state contributing to the rich diversity of India.
+Line 262: Culture and traditions thrive beautifully across all regions of Odisha.
+Line 263: Punjab is an integral state contributing to the rich diversity of India.
+Line 264: Culture and traditions thrive beautifully across all regions of Punjab.
+Line 265: Rajasthan is an integral state contributing to the rich diversity of India.
+Line 266: Culture and traditions thrive beautifully across all regions of Rajasthan.
+Line 267: Sikkim is an integral state contributing to the rich diversity of India.
+Line 268: Culture and traditions thrive beautifully across all regions of Sikkim.
+Line 269: Tamil Nadu is an integral state contributing to the rich diversity of India.
+Line 270: Culture and traditions thrive beautifully across all regions of Tamil Nadu.
+Line 271: Telangana is an integral state contributing to the rich diversity of India.
+Line 272: Culture and traditions thrive beautifully across all regions of Telangana.
+Line 273: Tripura is an integral state contributing to the rich diversity of India.
+Line 274: Culture and traditions thrive beautifully across all regions of Tripura.
+Line 275: Uttar Pradesh is an integral state contributing to the rich diversity of India.
+Line 276: Culture and traditions thrive beautifully across all regions of Uttar Pradesh.
+Line 277: Uttarakhand is an integral state contributing to the rich diversity of India.
+Line 278: Culture and traditions thrive beautifully across all regions of Uttarakhand.
+Line 279: West Bengal is an integral state contributing to the rich diversity of India.
+Line 280: Culture and traditions thrive beautifully across all regions of West Bengal.
+Line 281: Andaman and Nicobar Islands is a unique union territory managed under the central administration of India.
+Line 282: Chandigarh is a unique union territory managed under the central administration of India.
+Line 283: Dadra and Nagar Haveli and Daman and Diu is a unique union territory managed under the central administration of India.
+Line 284: Delhi is a unique union territory managed under the central administration of India.
+Line 285: Jammu and Kashmir is a unique union territory managed under the central administration of India.
+Line 286: Ladakh is a unique union territory managed under the central administration of India.
+Line 287: Lakshadweep is a unique union territory managed under the central administration of India.
+Line 288: Puducherry is a unique union territory managed under the central administration of India.
+Line 289: India's developmental milestone number 1 highlights progress in science, infrastructure, and technology.
+Line 290: India's developmental milestone number 2 highlights progress in science, infrastructure, and technology.
+Line 291: India's developmental milestone number 3 highlights progress in science, infrastructure, and technology.
+Line 292: India's developmental milestone number 4 highlights progress in science, infrastructure, and technology.
+Line 293: India's developmental milestone number 5 highlights progress in science, infrastructure, and technology.
+Line 294: India's developmental milestone number 6 highlights progress in science, infrastructure, and technology.
+Line 295: India's developmental milestone number 7 highlights progress in science, infrastructure, and technology.
+Line 296: India's developmental milestone number 8 highlights progress in science, infrastructure, and technology.
+Line 297: India's developmental milestone number 9 highlights progress in science, infrastructure, and technology.
+Line 298: India's developmental milestone number 10 highlights progress in science, infrastructure, and technology.
+Line 299: India's developmental milestone number 11 highlights progress in science, infrastructure, and technology.
+Line 300: India's developmental milestone number 12 highlights progress in science, infrastructure, and technology.
+Line 301: India's developmental milestone number 13 highlights progress in science, infrastructure, and technology.
+Line 302: India's developmental milestone number 14 highlights progress in science, infrastructure, and technology.
+Line 303: India's developmental milestone number 15 highlights progress in science, infrastructure, and technology.
+Line 304: India's developmental milestone number 16 highlights progress in science, infrastructure, and technology.
+Line 305: India's developmental milestone number 17 highlights progress in science, infrastructure, and technology.
+Line 306: India's developmental milestone number 18 highlights progress in science, infrastructure, and technology.
+Line 307: India's developmental milestone number 19 highlights progress in science, infrastructure, and technology.
+Line 308: India's developmental milestone number 20 highlights progress in science, infrastructure, and technology.
+Line 309: India's developmental milestone number 21 highlights progress in science, infrastructure, and technology.
+Line 310: India's developmental milestone number 22 highlights progress in science, infrastructure, and technology.
+Line 311: India's developmental milestone number 23 highlights progress in science, infrastructure, and technology.
+Line 312: India's developmental milestone number 24 highlights progress in science, infrastructure, and technology.
+Line 313: India's developmental milestone number 25 highlights progress in science, infrastructure, and technology.
+Line 314: India's developmental milestone number 26 highlights progress in science, infrastructure, and technology.
+Line 315: India's developmental milestone number 27 highlights progress in science, infrastructure, and technology.
+Line 316: India's developmental milestone number 28 highlights progress in science, infrastructure, and technology.
+Line 317: India's developmental milestone number 29 highlights progress in science, infrastructure, and technology.
+Line 318: India's developmental milestone number 30 highlights progress in science, infrastructure, and technology.
+Line 319: India's developmental milestone number 31 highlights progress in science, infrastructure, and technology.
+Line 320: India's developmental milestone number 32 highlights progress in science, infrastructure, and technology.
+Line 321: India's developmental milestone number 33 highlights progress in science, infrastructure, and technology.
+Line 322: India's developmental milestone number 34 highlights progress in science, infrastructure, and technology.
+Line 323: India's developmental milestone number 35 highlights progress in science, infrastructure, and technology.
+Line 324: India's developmental milestone number 36 highlights progress in science, infrastructure, and technology.
+Line 325: India's developmental milestone number 37 highlights progress in science, infrastructure, and technology.
+Line 326: India's developmental milestone number 38 highlights progress in science, infrastructure, and technology.
+Line 327: India's developmental milestone number 39 highlights progress in science, infrastructure, and technology.
+Line 328: India's developmental milestone number 40 highlights progress in science, infrastructure, and technology.
+Line 329: India's developmental milestone number 41 highlights progress in science, infrastructure, and technology.
+Line 330: India's developmental milestone number 42 highlights progress in science, infrastructure, and technology.
+Line 331: India's developmental milestone number 43 highlights progress in science, infrastructure, and technology.
+Line 332: India's developmental milestone number 44 highlights progress in science, infrastructure, and technology.
+Line 333: India's developmental milestone number 45 highlights progress in science, infrastructure, and technology.
+Line 334: India's developmental milestone number 46 highlights progress in science, infrastructure, and technology.
+Line 335: India's developmental milestone number 47 highlights progress in science, infrastructure, and technology.
+Line 336: India's developmental milestone number 48 highlights progress in science, infrastructure, and technology.
+Line 337: India's developmental milestone number 49 highlights progress in science, infrastructure, and technology.
+Line 338: India's developmental milestone number 50 highlights progress in science, infrastructure, and technology.
+Line 339: India's developmental milestone number 51 highlights progress in science, infrastructure, and technology.
+Line 340: India's developmental milestone number 52 highlights progress in science, infrastructure, and technology.
+Line 341: India's developmental milestone number 53 highlights progress in science, infrastructure, and technology.
+Line 342: India's developmental milestone number 54 highlights progress in science, infrastructure, and technology.
+Line 343: India's developmental milestone number 55 highlights progress in science, infrastructure, and technology.
+Line 344: India's developmental milestone number 56 highlights progress in science, infrastructure, and technology.
+Line 345: India's developmental milestone number 57 highlights progress in science, infrastructure, and technology.
+Line 346: India's developmental milestone number 58 highlights progress in science, infrastructure, and technology.
+Line 347: India's developmental milestone number 59 highlights progress in science, infrastructure, and technology.
+Line 348: India's developmental milestone number 60 highlights progress in science, infrastructure, and technology.
+Line 349: India's developmental milestone number 61 highlights progress in science, infrastructure, and technology.
+Line 350: India's developmental milestone number 62 highlights progress in science, infrastructure, and technology.
+Line 351: India's developmental milestone number 63 highlights progress in science, infrastructure, and technology.
+Line 352: India's developmental milestone number 64 highlights progress in science, infrastructure, and technology.
+Line 353: India's developmental milestone number 65 highlights progress in science, infrastructure, and technology.
+Line 354: India's developmental milestone number 66 highlights progress in science, infrastructure, and technology.
+Line 355: India's developmental milestone number 67 highlights progress in science, infrastructure, and technology.
+Line 356: India's developmental milestone number 68 highlights progress in science, infrastructure, and technology.
+Line 357: India's developmental milestone number 69 highlights progress in science, infrastructure, and technology.
+Line 358: India's developmental milestone number 70 highlights progress in science, infrastructure, and technology.
+Line 359: India's developmental milestone number 71 highlights progress in science, infrastructure, and technology.
+Line 360: India's developmental milestone number 72 highlights progress in science, infrastructure, and technology.
+Line 361: India's developmental milestone number 73 highlights progress in science, infrastructure, and technology.
+Line 362: India's developmental milestone number 74 highlights progress in science, infrastructure, and technology.
+Line 363: India's developmental milestone number 75 highlights progress in science, infrastructure, and technology.
+Line 364: India's developmental milestone number 76 highlights progress in science, infrastructure, and technology.
+Line 365: India's developmental milestone number 77 highlights progress in science, infrastructure, and technology.
+Line 366: India's developmental milestone number 78 highlights progress in science, infrastructure, and technology.
+Line 367: India's developmental milestone number 79 highlights progress in science, infrastructure, and technology.
+Line 368: India's developmental milestone number 80 highlights progress in science, infrastructure, and technology.
+Line 369: India's developmental milestone number 81 highlights progress in science, infrastructure, and technology.
+Line 370: India's developmental milestone number 82 highlights progress in science, infrastructure, and technology.
+Line 371: India's developmental milestone number 83 highlights progress in science, infrastructure, and technology.
+Line 372: India's developmental milestone number 84 highlights progress in science, infrastructure, and technology.
+Line 373: India's developmental milestone number 85 highlights progress in science, infrastructure, and technology.
+Line 374: India's developmental milestone number 86 highlights progress in science, infrastructure, and technology.
+Line 375: India's developmental milestone number 87 highlights progress in science, infrastructure, and technology.
+Line 376: India's developmental milestone number 88 highlights progress in science, infrastructure, and technology.
+Line 377: India's developmental milestone number 89 highlights progress in science, infrastructure, and technology.
+Line 378: India's developmental milestone number 90 highlights progress in science, infrastructure, and technology.
+Line 379: India's developmental milestone number 91 highlights progress in science, infrastructure, and technology.
+Line 380: India's developmental milestone number 92 highlights progress in science, infrastructure, and technology.
+Line 381: India's developmental milestone number 93 highlights progress in science, infrastructure, and technology.
+Line 382: India's developmental milestone number 94 highlights progress in science, infrastructure, and technology.
+Line 383: India's developmental milestone number 95 highlights progress in science, infrastructure, and technology.
+Line 384: India's developmental milestone number 96 highlights progress in science, infrastructure, and technology.
+Line 385: India's developmental milestone number 97 highlights progress in science, infrastructure, and technology.
+Line 386: India's developmental milestone number 98 highlights progress in science, infrastructure, and technology.
+Line 387: India's developmental milestone number 99 highlights progress in science, infrastructure, and technology.
+Line 388: India's developmental milestone number 100 highlights progress in science, infrastructure, and technology.
+Line 389: India is the seventh-largest country by geographical area in the world.
+Line 390: The official name of the country is the Republic of India.
+Line 391: New Delhi serves as the capital city of India.
+Line 392: India shares its land borders with Pakistan, China, Nepal, Bhutan, Bangladesh, and Myanmar.
+Line 393: The Indian Ocean, Arabian Sea, and the Bay of Bengal surround the Indian peninsula.
+Line 394: The national emblem of India is adapted from the Lion Capital of Ashoka at Sarnath.
+Line 395: The national flag of India is a horizontal tricolor of saffron, white, and green with the Ashoka Chakra.
+Line 396: The national anthem of India, 'Jana Gana Mana', was composed by Rabindranath Tagore.
+Line 397: The national song of India is 'Vande Mataram', composed by Bankim Chandra Chatterjee.
+Line 398: India achieved independence from British rule on August 15, 1947.
+Line 399: The Constitution of India came into effect on January 26, 1950, making it a republic.
+Line 400: India is known as the world's largest democracy.
+Line 401: The standard currency of the nation is the Indian Rupee (INR).
+Line 402: The Ganges is considered the most sacred river in India.
+Line 403: The majestic Himalayan mountain range forms the northern boundary of India.
+Line 404: The Taj Mahal, one of the Seven Wonders of the World, is located in Agra, Uttar Pradesh.
+Line 405: India is divided into 28 states and 8 union territories.
+Line 406: Hindi and English are the official languages used by the central government.
+Line 407: The Eighth Schedule of the Indian Constitution recognizes 22 official languages.
+Line 408: Yoga and Ayurveda originated in ancient India thousands of years ago.
+Line 409: India is the birthplace of major world religions including Hinduism, Buddhism, Jainism, and Sikhism.
+Line 410: The national animal of India is the Royal Bengal Tiger.
+Line 411: The national bird of India is the Indian Peacock.
+Line 412: The national flower of India is the Lotus.
+Line 413: The national fruit of India is the Mango.
+Line 414: The national tree of India is the Banyan Tree.
+Line 415: The national river of India is the Ganga.
+Line 416: The Indian economy is one of the fastest-growing major economies in the world.
+Line 417: ISRO (Indian Space Research Organisation) is India's premier national space agency.
+Line 418: India successfully launched its lunar mission, Chandrayaan-3, landing near the Moon's south pole.
+Line 419: Andhra Pradesh is an integral state contributing to the rich diversity of India.
+Line 420: Culture and traditions thrive beautifully across all regions of Andhra Pradesh.
+Line 421: Arunachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 422: Culture and traditions thrive beautifully across all regions of Arunachal Pradesh.
+Line 423: Assam is an integral state contributing to the rich diversity of India.
+Line 424: Culture and traditions thrive beautifully across all regions of Assam.
+Line 425: Bihar is an integral state contributing to the rich diversity of India.
+Line 426: Culture and traditions thrive beautifully across all regions of Bihar.
+Line 427: Chhattisgarh is an integral state contributing to the rich diversity of India.
+Line 428: Culture and traditions thrive beautifully across all regions of Chhattisgarh.
+Line 429: Goa is an integral state contributing to the rich diversity of India.
+Line 430: Culture and traditions thrive beautifully across all regions of Goa.
+Line 431: Gujarat is an integral state contributing to the rich diversity of India.
+Line 432: Culture and traditions thrive beautifully across all regions of Gujarat.
+Line 433: Haryana is an integral state contributing to the rich diversity of India.
+Line 434: Culture and traditions thrive beautifully across all regions of Haryana.
+Line 435: Himachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 436: Culture and traditions thrive beautifully across all regions of Himachal Pradesh.
+Line 437: Jharkhand is an integral state contributing to the rich diversity of India.
+Line 438: Culture and traditions thrive beautifully across all regions of Jharkhand.
+Line 439: Karnataka is an integral state contributing to the rich diversity of India.
+Line 440: Culture and traditions thrive beautifully across all regions of Karnataka.
+Line 441: Kerala is an integral state contributing to the rich diversity of India.
+Line 442: Culture and traditions thrive beautifully across all regions of Kerala.
+Line 443: Madhya Pradesh is an integral state contributing to the rich diversity of India.
+Line 444: Culture and traditions thrive beautifully across all regions of Madhya Pradesh.
+Line 445: Maharashtra is an integral state contributing to the rich diversity of India.
+Line 446: Culture and traditions thrive beautifully across all regions of Maharashtra.
+Line 447: Manipur is an integral state contributing to the rich diversity of India.
+Line 448: Culture and traditions thrive beautifully across all regions of Manipur.
+Line 449: Meghalaya is an integral state contributing to the rich diversity of India.
+Line 450: Culture and traditions thrive beautifully across all regions of Meghalaya.
+Line 451: Mizoram is an integral state contributing to the rich diversity of India.
+Line 452: Culture and traditions thrive beautifully across all regions of Mizoram.
+Line 453: Nagaland is an integral state contributing to the rich diversity of India.
+Line 454: Culture and traditions thrive beautifully across all regions of Nagaland.
+Line 455: Odisha is an integral state contributing to the rich diversity of India.
+Line 456: Culture and traditions thrive beautifully across all regions of Odisha.
+Line 457: Punjab is an integral state contributing to the rich diversity of India.
+Line 458: Culture and traditions thrive beautifully across all regions of Punjab.
+Line 459: Rajasthan is an integral state contributing to the rich diversity of India.
+Line 460: Culture and traditions thrive beautifully across all regions of Rajasthan.
+Line 461: Sikkim is an integral state contributing to the rich diversity of India.
+Line 462: Culture and traditions thrive beautifully across all regions of Sikkim.
+Line 463: Tamil Nadu is an integral state contributing to the rich diversity of India.
+Line 464: Culture and traditions thrive beautifully across all regions of Tamil Nadu.
+Line 465: Telangana is an integral state contributing to the rich diversity of India.
+Line 466: Culture and traditions thrive beautifully across all regions of Telangana.
+Line 467: Tripura is an integral state contributing to the rich diversity of India.
+Line 468: Culture and traditions thrive beautifully across all regions of Tripura.
+Line 469: Uttar Pradesh is an integral state contributing to the rich diversity of India.
+Line 470: Culture and traditions thrive beautifully across all regions of Uttar Pradesh.
+Line 471: Uttarakhand is an integral state contributing to the rich diversity of India.
+Line 472: Culture and traditions thrive beautifully across all regions of Uttarakhand.
+Line 473: West Bengal is an integral state contributing to the rich diversity of India.
+Line 474: Culture and traditions thrive beautifully across all regions of West Bengal.
+Line 475: Andaman and Nicobar Islands is a unique union territory managed under the central administration of India.
+Line 476: Chandigarh is a unique union territory managed under the central administration of India.
+Line 477: Dadra and Nagar Haveli and Daman and Diu is a unique union territory managed under the central administration of India.
+Line 478: Delhi is a unique union territory managed under the central administration of India.
+Line 479: Jammu and Kashmir is a unique union territory managed under the central administration of India.
+Line 480: Ladakh is a unique union territory managed under the central administration of India.
+Line 481: Lakshadweep is a unique union territory managed under the central administration of India.
+Line 482: Puducherry is a unique union territory managed under the central administration of India.
+Line 483: India's developmental milestone number 1 highlights progress in science, infrastructure, and technology.
+Line 484: India's developmental milestone number 2 highlights progress in science, infrastructure, and technology.
+Line 485: India's developmental milestone number 3 highlights progress in science, infrastructure, and technology.
+Line 486: India's developmental milestone number 4 highlights progress in science, infrastructure, and technology.
+Line 487: India's developmental milestone number 5 highlights progress in science, infrastructure, and technology.
+Line 488: India's developmental milestone number 6 highlights progress in science, infrastructure, and technology.
+Line 489: India's developmental milestone number 7 highlights progress in science, infrastructure, and technology.
+Line 490: India's developmental milestone number 8 highlights progress in science, infrastructure, and technology.
+Line 491: India's developmental milestone number 9 highlights progress in science, infrastructure, and technology.
+Line 492: India's developmental milestone number 10 highlights progress in science, infrastructure, and technology.
+Line 493: India's developmental milestone number 11 highlights progress in science, infrastructure, and technology.
+Line 494: India's developmental milestone number 12 highlights progress in science, infrastructure, and technology.
+Line 495: India's developmental milestone number 13 highlights progress in science, infrastructure, and technology.
+Line 496: India's developmental milestone number 14 highlights progress in science, infrastructure, and technology.
+Line 497: India's developmental milestone number 15 highlights progress in science, infrastructure, and technology.
+Line 498: India's developmental milestone number 16 highlights progress in science, infrastructure, and technology.
+Line 499: India's developmental milestone number 17 highlights progress in science, infrastructure, and technology.
+Line 500: India's developmental milestone number 18 highlights progress in science, infrastructure, and technology.
+Line 501: India's developmental milestone number 19 highlights progress in science, infrastructure, and technology.
+Line 502: India's developmental milestone number 20 highlights progress in science, infrastructure, and technology.
+Line 503: India's developmental milestone number 21 highlights progress in science, infrastructure, and technology.
+Line 504: India's developmental milestone number 22 highlights progress in science, infrastructure, and technology.
+Line 505: India's developmental milestone number 23 highlights progress in science, infrastructure, and technology.
+Line 506: India's developmental milestone number 24 highlights progress in science, infrastructure, and technology.
+Line 507: India's developmental milestone number 25 highlights progress in science, infrastructure, and technology.
+Line 508: India's developmental milestone number 26 highlights progress in science, infrastructure, and technology.
+Line 509: India's developmental milestone number 27 highlights progress in science, infrastructure, and technology.
+Line 510: India's developmental milestone number 28 highlights progress in science, infrastructure, and technology.
+Line 511: India's developmental milestone number 29 highlights progress in science, infrastructure, and technology.
+Line 512: India's developmental milestone number 30 highlights progress in science, infrastructure, and technology.
+Line 513: India's developmental milestone number 31 highlights progress in science, infrastructure, and technology.
+Line 514: India's developmental milestone number 32 highlights progress in science, infrastructure, and technology.
+Line 515: India's developmental milestone number 33 highlights progress in science, infrastructure, and technology.
+Line 516: India's developmental milestone number 34 highlights progress in science, infrastructure, and technology.
+Line 517: India's developmental milestone number 35 highlights progress in science, infrastructure, and technology.
+Line 518: India's developmental milestone number 36 highlights progress in science, infrastructure, and technology.
+Line 519: India's developmental milestone number 37 highlights progress in science, infrastructure, and technology.
+Line 520: India's developmental milestone number 38 highlights progress in science, infrastructure, and technology.
+Line 521: India's developmental milestone number 39 highlights progress in science, infrastructure, and technology.
+Line 522: India's developmental milestone number 40 highlights progress in science, infrastructure, and technology.
+Line 523: India's developmental milestone number 41 highlights progress in science, infrastructure, and technology.
+Line 524: India's developmental milestone number 42 highlights progress in science, infrastructure, and technology.
+Line 525: India's developmental milestone number 43 highlights progress in science, infrastructure, and technology.
+Line 526: India's developmental milestone number 44 highlights progress in science, infrastructure, and technology.
+Line 527: India's developmental milestone number 45 highlights progress in science, infrastructure, and technology.
+Line 528: India's developmental milestone number 46 highlights progress in science, infrastructure, and technology.
+Line 529: India's developmental milestone number 47 highlights progress in science, infrastructure, and technology.
+Line 530: India's developmental milestone number 48 highlights progress in science, infrastructure, and technology.
+Line 531: India's developmental milestone number 49 highlights progress in science, infrastructure, and technology.
+Line 532: India's developmental milestone number 50 highlights progress in science, infrastructure, and technology.
+Line 533: India's developmental milestone number 51 highlights progress in science, infrastructure, and technology.
+Line 534: India's developmental milestone number 52 highlights progress in science, infrastructure, and technology.
+Line 535: India's developmental milestone number 53 highlights progress in science, infrastructure, and technology.
+Line 536: India's developmental milestone number 54 highlights progress in science, infrastructure, and technology.
+Line 537: India's developmental milestone number 55 highlights progress in science, infrastructure, and technology.
+Line 538: India's developmental milestone number 56 highlights progress in science, infrastructure, and technology.
+Line 539: India's developmental milestone number 57 highlights progress in science, infrastructure, and technology.
+Line 540: India's developmental milestone number 58 highlights progress in science, infrastructure, and technology.
+Line 541: India's developmental milestone number 59 highlights progress in science, infrastructure, and technology.
+Line 542: India's developmental milestone number 60 highlights progress in science, infrastructure, and technology.
+Line 543: India's developmental milestone number 61 highlights progress in science, infrastructure, and technology.
+Line 544: India's developmental milestone number 62 highlights progress in science, infrastructure, and technology.
+Line 545: India's developmental milestone number 63 highlights progress in science, infrastructure, and technology.
+Line 546: India's developmental milestone number 64 highlights progress in science, infrastructure, and technology.
+Line 547: India's developmental milestone number 65 highlights progress in science, infrastructure, and technology.
+Line 548: India's developmental milestone number 66 highlights progress in science, infrastructure, and technology.
+Line 549: India's developmental milestone number 67 highlights progress in science, infrastructure, and technology.
+Line 550: India's developmental milestone number 68 highlights progress in science, infrastructure, and technology.
+Line 551: India's developmental milestone number 69 highlights progress in science, infrastructure, and technology.
+Line 552: India's developmental milestone number 70 highlights progress in science, infrastructure, and technology.
+Line 553: India's developmental milestone number 71 highlights progress in science, infrastructure, and technology.
+Line 554: India's developmental milestone number 72 highlights progress in science, infrastructure, and technology.
+Line 555: India's developmental milestone number 73 highlights progress in science, infrastructure, and technology.
+Line 556: India's developmental milestone number 74 highlights progress in science, infrastructure, and technology.
+Line 557: India's developmental milestone number 75 highlights progress in science, infrastructure, and technology.
+Line 558: India's developmental milestone number 76 highlights progress in science, infrastructure, and technology.
+Line 559: India's developmental milestone number 77 highlights progress in science, infrastructure, and technology.
+Line 560: India's developmental milestone number 78 highlights progress in science, infrastructure, and technology.
+Line 561: India's developmental milestone number 79 highlights progress in science, infrastructure, and technology.
+Line 562: India's developmental milestone number 80 highlights progress in science, infrastructure, and technology.
+Line 563: India's developmental milestone number 81 highlights progress in science, infrastructure, and technology.
+Line 564: India's developmental milestone number 82 highlights progress in science, infrastructure, and technology.
+Line 565: India's developmental milestone number 83 highlights progress in science, infrastructure, and technology.
+Line 566: India's developmental milestone number 84 highlights progress in science, infrastructure, and technology.
+Line 567: India's developmental milestone number 85 highlights progress in science, infrastructure, and technology.
+Line 568: India's developmental milestone number 86 highlights progress in science, infrastructure, and technology.
+Line 569: India's developmental milestone number 87 highlights progress in science, infrastructure, and technology.
+Line 570: India's developmental milestone number 88 highlights progress in science, infrastructure, and technology.
+Line 571: India's developmental milestone number 89 highlights progress in science, infrastructure, and technology.
+Line 572: India's developmental milestone number 90 highlights progress in science, infrastructure, and technology.
+Line 573: India's developmental milestone number 91 highlights progress in science, infrastructure, and technology.
+Line 574: India's developmental milestone number 92 highlights progress in science, infrastructure, and technology.
+Line 575: India's developmental milestone number 93 highlights progress in science, infrastructure, and technology.
+Line 576: India's developmental milestone number 94 highlights progress in science, infrastructure, and technology.
+Line 577: India's developmental milestone number 95 highlights progress in science, infrastructure, and technology.
+Line 578: India's developmental milestone number 96 highlights progress in science, infrastructure, and technology.
+Line 579: India's developmental milestone number 97 highlights progress in science, infrastructure, and technology.
+Line 580: India's developmental milestone number 98 highlights progress in science, infrastructure, and technology.
+Line 581: India's developmental milestone number 99 highlights progress in science, infrastructure, and technology.
+Line 582: India's developmental milestone number 100 highlights progress in science, infrastructure, and technology.
+Line 583: India is the seventh-largest country by geographical area in the world.
+Line 584: The official name of the country is the Republic of India.
+Line 585: New Delhi serves as the capital city of India.
+Line 586: India shares its land borders with Pakistan, China, Nepal, Bhutan, Bangladesh, and Myanmar.
+Line 587: The Indian Ocean, Arabian Sea, and the Bay of Bengal surround the Indian peninsula.
+Line 588: The national emblem of India is adapted from the Lion Capital of Ashoka at Sarnath.
+Line 589: The national flag of India is a horizontal tricolor of saffron, white, and green with the Ashoka Chakra.
+Line 590: The national anthem of India, 'Jana Gana Mana', was composed by Rabindranath Tagore.
+Line 591: The national song of India is 'Vande Mataram', composed by Bankim Chandra Chatterjee.
+Line 592: India achieved independence from British rule on August 15, 1947.
+Line 593: The Constitution of India came into effect on January 26, 1950, making it a republic.
+Line 594: India is known as the world's largest democracy.
+Line 595: The standard currency of the nation is the Indian Rupee (INR).
+Line 596: The Ganges is considered the most sacred river in India.
+Line 597: The majestic Himalayan mountain range forms the northern boundary of India.
+Line 598: The Taj Mahal, one of the Seven Wonders of the World, is located in Agra, Uttar Pradesh.
+Line 599: India is divided into 28 states and 8 union territories.
+Line 600: Hindi and English are the official languages used by the central government.
+Line 601: The Eighth Schedule of the Indian Constitution recognizes 22 official languages.
+Line 602: Yoga and Ayurveda originated in ancient India thousands of years ago.
+Line 603: India is the birthplace of major world religions including Hinduism, Buddhism, Jainism, and Sikhism.
+Line 604: The national animal of India is the Royal Bengal Tiger.
+Line 605: The national bird of India is the Indian Peacock.
+Line 606: The national flower of India is the Lotus.
+Line 607: The national fruit of India is the Mango.
+Line 608: The national tree of India is the Banyan Tree.
+Line 609: The national river of India is the Ganga.
+Line 610: The Indian economy is one of the fastest-growing major economies in the world.
+Line 611: ISRO (Indian Space Research Organisation) is India's premier national space agency.
+Line 612: India successfully launched its lunar mission, Chandrayaan-3, landing near the Moon's south pole.
+Line 613: Andhra Pradesh is an integral state contributing to the rich diversity of India.
+Line 614: Culture and traditions thrive beautifully across all regions of Andhra Pradesh.
+Line 615: Arunachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 616: Culture and traditions thrive beautifully across all regions of Arunachal Pradesh.
+Line 617: Assam is an integral state contributing to the rich diversity of India.
+Line 618: Culture and traditions thrive beautifully across all regions of Assam.
+Line 619: Bihar is an integral state contributing to the rich diversity of India.
+Line 620: Culture and traditions thrive beautifully across all regions of Bihar.
+Line 621: Chhattisgarh is an integral state contributing to the rich diversity of India.
+Line 622: Culture and traditions thrive beautifully across all regions of Chhattisgarh.
+Line 623: Goa is an integral state contributing to the rich diversity of India.
+Line 624: Culture and traditions thrive beautifully across all regions of Goa.
+Line 625: Gujarat is an integral state contributing to the rich diversity of India.
+Line 626: Culture and traditions thrive beautifully across all regions of Gujarat.
+Line 627: Haryana is an integral state contributing to the rich diversity of India.
+Line 628: Culture and traditions thrive beautifully across all regions of Haryana.
+Line 629: Himachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 630: Culture and traditions thrive beautifully across all regions of Himachal Pradesh.
+Line 631: Jharkhand is an integral state contributing to the rich diversity of India.
+Line 632: Culture and traditions thrive beautifully across all regions of Jharkhand.
+Line 633: Karnataka is an integral state contributing to the rich diversity of India.
+Line 634: Culture and traditions thrive beautifully across all regions of Karnataka.
+Line 635: Kerala is an integral state contributing to the rich diversity of India.
+Line 636: Culture and traditions thrive beautifully across all regions of Kerala.
+Line 637: Madhya Pradesh is an integral state contributing to the rich diversity of India.
+Line 638: Culture and traditions thrive beautifully across all regions of Madhya Pradesh.
+Line 639: Maharashtra is an integral state contributing to the rich diversity of India.
+Line 640: Culture and traditions thrive beautifully across all regions of Maharashtra.
+Line 641: Manipur is an integral state contributing to the rich diversity of India.
+Line 642: Culture and traditions thrive beautifully across all regions of Manipur.
+Line 643: Meghalaya is an integral state contributing to the rich diversity of India.
+Line 644: Culture and traditions thrive beautifully across all regions of Meghalaya.
+Line 645: Mizoram is an integral state contributing to the rich diversity of India.
+Line 646: Culture and traditions thrive beautifully across all regions of Mizoram.
+Line 647: Nagaland is an integral state contributing to the rich diversity of India.
+Line 648: Culture and traditions thrive beautifully across all regions of Nagaland.
+Line 649: Odisha is an integral state contributing to the rich diversity of India.
+Line 650: Culture and traditions thrive beautifully across all regions of Odisha.
+Line 651: Punjab is an integral state contributing to the rich diversity of India.
+Line 652: Culture and traditions thrive beautifully across all regions of Punjab.
+Line 653: Rajasthan is an integral state contributing to the rich diversity of India.
+Line 654: Culture and traditions thrive beautifully across all regions of Rajasthan.
+Line 655: Sikkim is an integral state contributing to the rich diversity of India.
+Line 656: Culture and traditions thrive beautifully across all regions of Sikkim.
+Line 657: Tamil Nadu is an integral state contributing to the rich diversity of India.
+Line 658: Culture and traditions thrive beautifully across all regions of Tamil Nadu.
+Line 659: Telangana is an integral state contributing to the rich diversity of India.
+Line 660: Culture and traditions thrive beautifully across all regions of Telangana.
+Line 661: Tripura is an integral state contributing to the rich diversity of India.
+Line 662: Culture and traditions thrive beautifully across all regions of Tripura.
+Line 663: Uttar Pradesh is an integral state contributing to the rich diversity of India.
+Line 664: Culture and traditions thrive beautifully across all regions of Uttar Pradesh.
+Line 665: Uttarakhand is an integral state contributing to the rich diversity of India.
+Line 666: Culture and traditions thrive beautifully across all regions of Uttarakhand.
+Line 667: West Bengal is an integral state contributing to the rich diversity of India.
+Line 668: Culture and traditions thrive beautifully across all regions of West Bengal.
+Line 669: Andaman and Nicobar Islands is a unique union territory managed under the central administration of India.
+Line 670: Chandigarh is a unique union territory managed under the central administration of India.
+Line 671: Dadra and Nagar Haveli and Daman and Diu is a unique union territory managed under the central administration of India.
+Line 672: Delhi is a unique union territory managed under the central administration of India.
+Line 673: Jammu and Kashmir is a unique union territory managed under the central administration of India.
+Line 674: Ladakh is a unique union territory managed under the central administration of India.
+Line 675: Lakshadweep is a unique union territory managed under the central administration of India.
+Line 676: Puducherry is a unique union territory managed under the central administration of India.
+Line 677: India's developmental milestone number 1 highlights progress in science, infrastructure, and technology.
+Line 678: India's developmental milestone number 2 highlights progress in science, infrastructure, and technology.
+Line 679: India's developmental milestone number 3 highlights progress in science, infrastructure, and technology.
+Line 680: India's developmental milestone number 4 highlights progress in science, infrastructure, and technology.
+Line 681: India's developmental milestone number 5 highlights progress in science, infrastructure, and technology.
+Line 682: India's developmental milestone number 6 highlights progress in science, infrastructure, and technology.
+Line 683: India's developmental milestone number 7 highlights progress in science, infrastructure, and technology.
+Line 684: India's developmental milestone number 8 highlights progress in science, infrastructure, and technology.
+Line 685: India's developmental milestone number 9 highlights progress in science, infrastructure, and technology.
+Line 686: India's developmental milestone number 10 highlights progress in science, infrastructure, and technology.
+Line 687: India's developmental milestone number 11 highlights progress in science, infrastructure, and technology.
+Line 688: India's developmental milestone number 12 highlights progress in science, infrastructure, and technology.
+Line 689: India's developmental milestone number 13 highlights progress in science, infrastructure, and technology.
+Line 690: India's developmental milestone number 14 highlights progress in science, infrastructure, and technology.
+Line 691: India's developmental milestone number 15 highlights progress in science, infrastructure, and technology.
+Line 692: India's developmental milestone number 16 highlights progress in science, infrastructure, and technology.
+Line 693: India's developmental milestone number 17 highlights progress in science, infrastructure, and technology.
+Line 694: India's developmental milestone number 18 highlights progress in science, infrastructure, and technology.
+Line 695: India's developmental milestone number 19 highlights progress in science, infrastructure, and technology.
+Line 696: India's developmental milestone number 20 highlights progress in science, infrastructure, and technology.
+Line 697: India's developmental milestone number 21 highlights progress in science, infrastructure, and technology.
+Line 698: India's developmental milestone number 22 highlights progress in science, infrastructure, and technology.
+Line 699: India's developmental milestone number 23 highlights progress in science, infrastructure, and technology.
+Line 700: India's developmental milestone number 24 highlights progress in science, infrastructure, and technology.
+Line 701: India's developmental milestone number 25 highlights progress in science, infrastructure, and technology.
+Line 702: India's developmental milestone number 26 highlights progress in science, infrastructure, and technology.
+Line 703: India's developmental milestone number 27 highlights progress in science, infrastructure, and technology.
+Line 704: India's developmental milestone number 28 highlights progress in science, infrastructure, and technology.
+Line 705: India's developmental milestone number 29 highlights progress in science, infrastructure, and technology.
+Line 706: India's developmental milestone number 30 highlights progress in science, infrastructure, and technology.
+Line 707: India's developmental milestone number 31 highlights progress in science, infrastructure, and technology.
+Line 708: India's developmental milestone number 32 highlights progress in science, infrastructure, and technology.
+Line 709: India's developmental milestone number 33 highlights progress in science, infrastructure, and technology.
+Line 710: India's developmental milestone number 34 highlights progress in science, infrastructure, and technology.
+Line 711: India's developmental milestone number 35 highlights progress in science, infrastructure, and technology.
+Line 712: India's developmental milestone number 36 highlights progress in science, infrastructure, and technology.
+Line 713: India's developmental milestone number 37 highlights progress in science, infrastructure, and technology.
+Line 714: India's developmental milestone number 38 highlights progress in science, infrastructure, and technology.
+Line 715: India's developmental milestone number 39 highlights progress in science, infrastructure, and technology.
+Line 716: India's developmental milestone number 40 highlights progress in science, infrastructure, and technology.
+Line 717: India's developmental milestone number 41 highlights progress in science, infrastructure, and technology.
+Line 718: India's developmental milestone number 42 highlights progress in science, infrastructure, and technology.
+Line 719: India's developmental milestone number 43 highlights progress in science, infrastructure, and technology.
+Line 720: India's developmental milestone number 44 highlights progress in science, infrastructure, and technology.
+Line 721: India's developmental milestone number 45 highlights progress in science, infrastructure, and technology.
+Line 722: India's developmental milestone number 46 highlights progress in science, infrastructure, and technology.
+Line 723: India's developmental milestone number 47 highlights progress in science, infrastructure, and technology.
+Line 724: India's developmental milestone number 48 highlights progress in science, infrastructure, and technology.
+Line 725: India's developmental milestone number 49 highlights progress in science, infrastructure, and technology.
+Line 726: India's developmental milestone number 50 highlights progress in science, infrastructure, and technology.
+Line 727: India's developmental milestone number 51 highlights progress in science, infrastructure, and technology.
+Line 728: India's developmental milestone number 52 highlights progress in science, infrastructure, and technology.
+Line 729: India's developmental milestone number 53 highlights progress in science, infrastructure, and technology.
+Line 730: India's developmental milestone number 54 highlights progress in science, infrastructure, and technology.
+Line 731: India's developmental milestone number 55 highlights progress in science, infrastructure, and technology.
+Line 732: India's developmental milestone number 56 highlights progress in science, infrastructure, and technology.
+Line 733: India's developmental milestone number 57 highlights progress in science, infrastructure, and technology.
+Line 734: India's developmental milestone number 58 highlights progress in science, infrastructure, and technology.
+Line 735: India's developmental milestone number 59 highlights progress in science, infrastructure, and technology.
+Line 736: India's developmental milestone number 60 highlights progress in science, infrastructure, and technology.
+Line 737: India's developmental milestone number 61 highlights progress in science, infrastructure, and technology.
+Line 738: India's developmental milestone number 62 highlights progress in science, infrastructure, and technology.
+Line 739: India's developmental milestone number 63 highlights progress in science, infrastructure, and technology.
+Line 740: India's developmental milestone number 64 highlights progress in science, infrastructure, and technology.
+Line 741: India's developmental milestone number 65 highlights progress in science, infrastructure, and technology.
+Line 742: India's developmental milestone number 66 highlights progress in science, infrastructure, and technology.
+Line 743: India's developmental milestone number 67 highlights progress in science, infrastructure, and technology.
+Line 744: India's developmental milestone number 68 highlights progress in science, infrastructure, and technology.
+Line 745: India's developmental milestone number 69 highlights progress in science, infrastructure, and technology.
+Line 746: India's developmental milestone number 70 highlights progress in science, infrastructure, and technology.
+Line 747: India's developmental milestone number 71 highlights progress in science, infrastructure, and technology.
+Line 748: India's developmental milestone number 72 highlights progress in science, infrastructure, and technology.
+Line 749: India's developmental milestone number 73 highlights progress in science, infrastructure, and technology.
+Line 750: India's developmental milestone number 74 highlights progress in science, infrastructure, and technology.
+Line 751: India's developmental milestone number 75 highlights progress in science, infrastructure, and technology.
+Line 752: India's developmental milestone number 76 highlights progress in science, infrastructure, and technology.
+Line 753: India's developmental milestone number 77 highlights progress in science, infrastructure, and technology.
+Line 754: India's developmental milestone number 78 highlights progress in science, infrastructure, and technology.
+Line 755: India's developmental milestone number 79 highlights progress in science, infrastructure, and technology.
+Line 756: India's developmental milestone number 80 highlights progress in science, infrastructure, and technology.
+Line 757: India's developmental milestone number 81 highlights progress in science, infrastructure, and technology.
+Line 758: India's developmental milestone number 82 highlights progress in science, infrastructure, and technology.
+Line 759: India's developmental milestone number 83 highlights progress in science, infrastructure, and technology.
+Line 760: India's developmental milestone number 84 highlights progress in science, infrastructure, and technology.
+Line 761: India's developmental milestone number 85 highlights progress in science, infrastructure, and technology.
+Line 762: India's developmental milestone number 86 highlights progress in science, infrastructure, and technology.
+Line 763: India's developmental milestone number 87 highlights progress in science, infrastructure, and technology.
+Line 764: India's developmental milestone number 88 highlights progress in science, infrastructure, and technology.
+Line 765: India's developmental milestone number 89 highlights progress in science, infrastructure, and technology.
+Line 766: India's developmental milestone number 90 highlights progress in science, infrastructure, and technology.
+Line 767: India's developmental milestone number 91 highlights progress in science, infrastructure, and technology.
+Line 768: India's developmental milestone number 92 highlights progress in science, infrastructure, and technology.
+Line 769: India's developmental milestone number 93 highlights progress in science, infrastructure, and technology.
+Line 770: India's developmental milestone number 94 highlights progress in science, infrastructure, and technology.
+Line 771: India's developmental milestone number 95 highlights progress in science, infrastructure, and technology.
+Line 772: India's developmental milestone number 96 highlights progress in science, infrastructure, and technology.
+Line 773: India's developmental milestone number 97 highlights progress in science, infrastructure, and technology.
+Line 774: India's developmental milestone number 98 highlights progress in science, infrastructure, and technology.
+Line 775: India's developmental milestone number 99 highlights progress in science, infrastructure, and technology.
+Line 776: India's developmental milestone number 100 highlights progress in science, infrastructure, and technology.
+Line 777: India is the seventh-largest country by geographical area in the world.
+Line 778: The official name of the country is the Republic of India.
+Line 779: New Delhi serves as the capital city of India.
+Line 780: India shares its land borders with Pakistan, China, Nepal, Bhutan, Bangladesh, and Myanmar.
+Line 781: The Indian Ocean, Arabian Sea, and the Bay of Bengal surround the Indian peninsula.
+Line 782: The national emblem of India is adapted from the Lion Capital of Ashoka at Sarnath.
+Line 783: The national flag of India is a horizontal tricolor of saffron, white, and green with the Ashoka Chakra.
+Line 784: The national anthem of India, 'Jana Gana Mana', was composed by Rabindranath Tagore.
+Line 785: The national song of India is 'Vande Mataram', composed by Bankim Chandra Chatterjee.
+Line 786: India achieved independence from British rule on August 15, 1947.
+Line 787: The Constitution of India came into effect on January 26, 1950, making it a republic.
+Line 788: India is known as the world's largest democracy.
+Line 789: The standard currency of the nation is the Indian Rupee (INR).
+Line 790: The Ganges is considered the most sacred river in India.
+Line 791: The majestic Himalayan mountain range forms the northern boundary of India.
+Line 792: The Taj Mahal, one of the Seven Wonders of the World, is located in Agra, Uttar Pradesh.
+Line 793: India is divided into 28 states and 8 union territories.
+Line 794: Hindi and English are the official languages used by the central government.
+Line 795: The Eighth Schedule of the Indian Constitution recognizes 22 official languages.
+Line 796: Yoga and Ayurveda originated in ancient India thousands of years ago.
+Line 797: India is the birthplace of major world religions including Hinduism, Buddhism, Jainism, and Sikhism.
+Line 798: The national animal of India is the Royal Bengal Tiger.
+Line 799: The national bird of India is the Indian Peacock.
+Line 800: The national flower of India is the Lotus.
+Line 801: The national fruit of India is the Mango.
+Line 802: The national tree of India is the Banyan Tree.
+Line 803: The national river of India is the Ganga.
+Line 804: The Indian economy is one of the fastest-growing major economies in the world.
+Line 805: ISRO (Indian Space Research Organisation) is India's premier national space agency.
+Line 806: India successfully launched its lunar mission, Chandrayaan-3, landing near the Moon's south pole.
+Line 807: Andhra Pradesh is an integral state contributing to the rich diversity of India.
+Line 808: Culture and traditions thrive beautifully across all regions of Andhra Pradesh.
+Line 809: Arunachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 810: Culture and traditions thrive beautifully across all regions of Arunachal Pradesh.
+Line 811: Assam is an integral state contributing to the rich diversity of India.
+Line 812: Culture and traditions thrive beautifully across all regions of Assam.
+Line 813: Bihar is an integral state contributing to the rich diversity of India.
+Line 814: Culture and traditions thrive beautifully across all regions of Bihar.
+Line 815: Chhattisgarh is an integral state contributing to the rich diversity of India.
+Line 816: Culture and traditions thrive beautifully across all regions of Chhattisgarh.
+Line 817: Goa is an integral state contributing to the rich diversity of India.
+Line 818: Culture and traditions thrive beautifully across all regions of Goa.
+Line 819: Gujarat is an integral state contributing to the rich diversity of India.
+Line 820: Culture and traditions thrive beautifully across all regions of Gujarat.
+Line 821: Haryana is an integral state contributing to the rich diversity of India.
+Line 822: Culture and traditions thrive beautifully across all regions of Haryana.
+Line 823: Himachal Pradesh is an integral state contributing to the rich diversity of India.
+Line 824: Culture and traditions thrive beautifully across all regions of Himachal Pradesh.
+Line 825: Jharkhand is an integral state contributing to the rich diversity of India.
+Line 826: Culture and traditions thrive beautifully across all regions of Jharkhand.
+Line 827: Karnataka is an integral state contributing to the rich diversity of India.
+Line 828: Culture and traditions thrive beautifully across all regions of Karnataka.
+Line 829: Kerala is an integral state contributing to the rich diversity of India.
+Line 830: Culture and traditions thrive beautifully across all regions of Kerala.
+Line 831: Madhya Pradesh is an integral state contributing to the rich diversity of India.
+Line 832: Culture and traditions thrive beautifully across all regions of Madhya Pradesh.
+Line 833: Maharashtra is an integral state contributing to the rich diversity of India.
+Line 834: Culture and traditions thrive beautifully across all regions of Maharashtra.
+Line 835: Manipur is an integral state contributing to the rich diversity of India.
+Line 836: Culture and traditions thrive beautifully across all regions of Manipur.
+Line 837: Meghalaya is an integral state contributing to the rich diversity of India.
+Line 838: Culture and traditions thrive beautifully across all regions of Meghalaya.
+Line 839: Mizoram is an integral state contributing to the rich diversity of India.
+Line 840: Culture and traditions thrive beautifully across all regions of Mizoram.
+Line 841: Nagaland is an integral state contributing to the rich diversity of India.
+Line 842: Culture and traditions thrive beautifully across all regions of Nagaland.
+Line 843: Odisha is an integral state contributing to the rich diversity of India.
+Line 844: Culture and traditions thrive beautifully across all regions of Odisha.
+Line 845: Punjab is an integral state contributing to the rich diversity of India.
+Line 846: Culture and traditions thrive beautifully across all regions of Punjab.
+Line 847: Rajasthan is an integral state contributing to the rich diversity of India.
+Line 848: Culture and traditions thrive beautifully across all regions of Rajasthan.
+Line 849: Sikkim is an integral state contributing to the rich diversity of India.
+Line 850: Culture and traditions thrive beautifully across all regions of Sikkim.
+Line 851: Tamil Nadu is an integral state contributing to the rich diversity of India.
+Line 852: Culture and traditions thrive beautifully across all regions of Tamil Nadu.
+Line 853: Telangana is an integral state contributing to the rich diversity of India.
+Line 854: Culture and traditions thrive beautifully across all regions of Telangana.
+Line 855: Tripura is an integral state contributing to the rich diversity of India.
+Line 856: Culture and traditions thrive beautifully across all regions of Tripura.
+Line 857: Uttar Pradesh is an integral state contributing to the rich diversity of India.
+Line 858: Culture and traditions thrive beautifully across all regions of Uttar Pradesh.
+Line 859: Uttarakhand is an integral state contributing to the rich diversity of India.
+Line 860: Culture and traditions thrive beautifully across all regions of Uttarakhand.
+Line 861: West Bengal is an integral state contributing to the rich diversity of India.
+Line 862: Culture and traditions thrive beautifully across all regions of West Bengal.
+Line 863: Andaman and Nicobar Islands is a unique union territory managed under the central administration of India.
+Line 864: Chandigarh is a unique union territory managed under the central administration of India.
+Line 865: Dadra and Nagar Haveli and Daman and Diu is a unique union territory managed under the central administration of India.
+Line 866: Delhi is a unique union territory managed under the central administration of India.
+Line 867: Jammu and Kashmir is a unique union territory managed under the central administration of India.
+Line 868: Ladakh is a unique union territory managed under the central administration of India.
+Line 869: Lakshadweep is a unique union territory managed under the central administration of India.
+Line 870: Puducherry is a unique union territory managed under the central administration of India.
+Line 871: India's developmental milestone number 1 highlights progress in science, infrastructure, and technology.
+Line 872: India's developmental milestone number 2 highlights progress in science, infrastructure, and technology.
+Line 873: India's developmental milestone number 3 highlights progress in science, infrastructure, and technology.
+Line 874: India's developmental milestone number 4 highlights progress in science, infrastructure, and technology.
+Line 875: India's developmental milestone number 5 highlights progress in science, infrastructure, and technology.
+Line 876: India's developmental milestone number 6 highlights progress in science, infrastructure, and technology.
+Line 877: India's developmental milestone number 7 highlights progress in science, infrastructure, and technology.
+Line 878: India's developmental milestone number 8 highlights progress in science, infrastructure, and technology.
+Line 879: India's developmental milestone number 9 highlights progress in science, infrastructure, and technology.
+Line 880: India's developmental milestone number 10 highlights progress in science, infrastructure, and technology.
+Line 881: India's developmental milestone number 11 highlights progress in science, infrastructure, and technology.
+Line 882: India's developmental milestone number 12 highlights progress in science, infrastructure, and technology.
+Line 883: India's developmental milestone number 13 highlights progress in science, infrastructure, and technology.
+Line 884: India's developmental milestone number 14 highlights progress in science, infrastructure, and technology.
+Line 885: India's developmental milestone number 15 highlights progress in science, infrastructure, and technology.
+Line 886: India's developmental milestone number 16 highlights progress in science, infrastructure, and technology.
+Line 887: India's developmental milestone number 17 highlights progress in science, infrastructure, and technology.
+Line 888: India's developmental milestone number 18 highlights progress in science, infrastructure, and technology.
+Line 889: India's developmental milestone number 19 highlights progress in science, infrastructure, and technology.
+Line 890: India's developmental milestone number 20 highlights progress in science, infrastructure, and technology.
+Line 891: India's developmental milestone number 21 highlights progress in science, infrastructure, and technology.
+Line 892: India's developmental milestone number 22 highlights progress in science, infrastructure, and technology.
+Line 893: India's developmental milestone number 23 highlights progress in science, infrastructure, and technology.
+Line 894: India's developmental milestone number 24 highlights progress in science, infrastructure, and technology.
+Line 895: India's developmental milestone number 25 highlights progress in science, infrastructure, and technology.
+Line 896: India's developmental milestone number 26 highlights progress in science, infrastructure, and technology.
+Line 897: India's developmental milestone number 27 highlights progress in science, infrastructure, and technology.
+Line 898: India's developmental milestone number 28 highlights progress in science, infrastructure, and technology.
+Line 899: India's developmental milestone number 29 highlights progress in science, infrastructure, and technology.
+Line 900: India's developmental milestone number 30 highlights progress in science, infrastructure, and technology.
+Line 901: India's developmental milestone number 31 highlights progress in science, infrastructure, and technology.
+Line 902: India's developmental milestone number 32 highlights progress in science, infrastructure, and technology.
+Line 903: India's developmental milestone number 33 highlights progress in science, infrastructure, and technology.
+Line 904: India's developmental milestone number 34 highlights progress in science, infrastructure, and technology.
+Line 905: India's developmental milestone number 35 highlights progress in science, infrastructure, and technology.
+Line 906: India's developmental milestone number 36 highlights progress in science, infrastructure, and technology.
+Line 907: India's developmental milestone number 37 highlights progress in science, infrastructure, and technology.
+Line 908: India's developmental milestone number 38 highlights progress in science, infrastructure, and technology.
+Line 909: India's developmental milestone number 39 highlights progress in science, infrastructure, and technology.
+Line 910: India's developmental milestone number 40 highlights progress in science, infrastructure, and technology.
+Line 911: India's developmental milestone number 41 highlights progress in science, infrastructure, and technology.
+Line 912: India's developmental milestone number 42 highlights progress in science, infrastructure, and technology.
+Line 913: India's developmental milestone number 43 highlights progress in science, infrastructure, and technology.
+Line 914: India's developmental milestone number 44 highlights progress in science, infrastructure, and technology.
+Line 915: India's developmental milestone number 45 highlights progress in science, infrastructure, and technology.
+Line 916: India's developmental milestone number 46 highlights progress in science, infrastructure, and technology.
+Line 917: India's developmental milestone number 47 highlights progress in science, infrastructure, and technology.
+Line 918: India's developmental milestone number 48 highlights progress in science, infrastructure, and technology.
+Line 919: India's developmental milestone number 49 highlights progress in science, infrastructure, and technology.
+Line 920: India's developmental milestone number 50 highlights progress in science, infrastructure, and technology.
+Line 921: India's developmental milestone number 51 highlights progress in science, infrastructure, and technology.
+Line 922: India's developmental milestone number 52 highlights progress in science, infrastructure, and technology.
+Line 923: India's developmental milestone number 53 highlights progress in science, infrastructure, and technology.
+Line 924: India's developmental milestone number 54 highlights progress in science, infrastructure, and technology.
+Line 925: India's developmental milestone number 55 highlights progress in science, infrastructure, and technology.
+Line 926: India's developmental milestone number 56 highlights progress in science, infrastructure, and technology.
+Line 927: India's developmental milestone number 57 highlights progress in science, infrastructure, and technology.
+Line 928: India's developmental milestone number 58 highlights progress in science, infrastructure, and technology.
+Line 929: India's developmental milestone number 59 highlights progress in science, infrastructure, and technology.
+Line 930: India's developmental milestone number 60 highlights progress in science, infrastructure, and technology.
+Line 931: India's developmental milestone number 61 highlights progress in science, infrastructure, and technology.
+Line 932: India's developmental milestone number 62 highlights progress in science, infrastructure, and technology.
+Line 933: India's developmental milestone number 63 highlights progress in science, infrastructure, and technology.
+Line 934: India's developmental milestone number 64 highlights progress in science, infrastructure, and technology.
+Line 935: India's developmental milestone number 65 highlights progress in science, infrastructure, and technology.
+Line 936: India's developmental milestone number 66 highlights progress in science, infrastructure, and technology.
+Line 937: India's developmental milestone number 67 highlights progress in science, infrastructure, and technology.
+Line 938: India's developmental milestone number 68 highlights progress in science, infrastructure, and technology.
+Line 939: India's developmental milestone number 69 highlights progress in science, infrastructure, and technology.
+Line 940: India's developmental milestone number 70 highlights progress in science, infrastructure, and technology.
+Line 941: India's developmental milestone number 71 highlights progress in science, infrastructure, and technology.
+Line 942: India's developmental milestone number 72 highlights progress in science, infrastructure, and technology.
+Line 943: India's developmental milestone number 73 highlights progress in science, infrastructure, and technology.
+Line 944: India's developmental milestone number 74 highlights progress in science, infrastructure, and technology.
+Line 945: India's developmental milestone number 75 highlights progress in science, infrastructure, and technology.
+Line 946: India's developmental milestone number 76 highlights progress in science, infrastructure, and technology.
+Line 947: India's developmental milestone number 77 highlights progress in science, infrastructure, and technology.
+Line 948: India's developmental milestone number 78 highlights progress in science, infrastructure, and technology.
+Line 949: India's developmental milestone number 79 highlights progress in science, infrastructure, and technology.
+Line 950: India's developmental milestone number 80 highlights progress in science, infrastructure, and technology.
+Line 951: India's developmental milestone number 81 highlights progress in science, infrastructure, and technology.
+Line 952: India's developmental milestone number 82 highlights progress in science, infrastructure, and technology.
+Line 953: India's developmental milestone number 83 highlights progress in science, infrastructure, and technology.
+Line 954: India's developmental milestone number 84 highlights progress in science, infrastructure, and technology.
+Line 955: India's developmental milestone number 85 highlights progress in science, infrastructure, and technology.
+Line 956: India's developmental milestone number 86 highlights progress in science, infrastructure, and technology.
+Line 957: India's developmental milestone number 87 highlights progress in science, infrastructure, and technology.
+Line 958: India's developmental milestone number 88 highlights progress in science, infrastructure, and technology.
+Line 959: India's developmental milestone number 89 highlights progress in science, infrastructure, and technology.
+Line 960: India's developmental milestone number 90 highlights progress in science, infrastructure, and technology.
+Line 961: India's developmental milestone number 91 highlights progress in science, infrastructure, and technology.
+Line 962: India's developmental milestone number 92 highlights progress in science, infrastructure, and technology.
+Line 963: India's developmental milestone number 93 highlights progress in science, infrastructure, and technology.
+Line 964: India's developmental milestone number 94 highlights progress in science, infrastructure, and technology.
+Line 965: India's developmental milestone number 95 highlights progress in science, infrastructure, and technology.
+Line 966: India's developmental milestone number 96 highlights progress in science, infrastructure, and technology.
+Line 967: India's developmental milestone number 97 highlights progress in science, infrastructure, and technology.
+Line 968: India's developmental milestone number 98 highlights progress in science, infrastructure, and technology.
+Line 969: India's developmental milestone number 99 highlights progress in science, infrastructure, and technology.
+Line 970: India's developmental milestone number 100 highlights progress in science, infrastructure, and technology.
+Line 971: India is the seventh-largest country by geographical area in the world.
+Line 972: The official name of the country is the Republic of India.
+Line 973: New Delhi serves as the capital city of India.
+Line 974: India shares its land borders with Pakistan, China, Nepal, Bhutan, Bangladesh, and Myanmar.
+Line 975: The Indian Ocean, Arabian Sea, and the Bay of Bengal surround the Indian peninsula.
+Line 976: The national emblem of India is adapted from the Lion Capital of Ashoka at Sarnath.
+Line 977: The national flag of India is a horizontal tricolor of saffron, white, and green with the Ashoka Chakra.
+Line 978: The national anthem of India, 'Jana Gana Mana', was composed by Rabindranath Tagore.
+Line 979: The national song of India is 'Vande Mataram', composed by Bankim Chandra Chatterjee.
+Line 980: India achieved independence from British rule on August 15, 1947.
+Line 981: The Constitution of India came into effect on January 26, 1950, making it a republic.
+Line 982: India is known as the world's largest democracy.
+Line 983: The standard currency of the nation is the Indian Rupee (INR).
+Line 984: The Ganges is considered the most sacred river in India.
+Line 985: The majestic Himalayan mountain range forms the northern boundary of India.
+Line 986: The Taj Mahal, one of the Seven Wonders of the World, is located in Agra, Uttar Pradesh.
+Line 987: India is divided into 28 states and 8 union territories.
+Line 988: Hindi and English are the official languages used by the central government.
+Line 989: The Eighth Schedule of the Indian Constitution recognizes 22 official languages.
+Line 990: Yoga and Ayurveda originated in ancient India thousands of years ago.
+Line 991: India is the birthplace of major world religions including Hinduism, Buddhism, Jainism, and Sikhism.
+Line 992: The national animal of India is the Royal Bengal Tiger.
+Line 993: The national bird of India is the Indian Peacock.
+Line 994: The national flower of India is the Lotus.
+Line 995: The national fruit of India is the Mango.
+Line 996: The national tree of India is the Banyan Tree.
+Line 997: The national river of India is the Ganga.
+Line 998: The Indian economy is one of the fastest-growing major economies in the world.
+Line 999: ISRO (Indian Space Research Organisation) is India's premier national space agency.
+Line 1000: India successfully launched its lunar mission, Chandrayaan-3, landing near the Moon's south pole.
